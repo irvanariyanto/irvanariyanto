@@ -2,6 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:2563EB,100:7C3AED&amp;height=180&amp;section=header&amp;text=Irvan%20Ariyanto&amp;fontSize=44&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Senior%20Software%20Engineer%20%7C%20Backend%20and%20AI%20Systems&amp;descAlignY=58&amp;descSize=16" alt="Irvan Ariyanto banner" />
 
+[![Website](https://img.shields.io/badge/Website-irvanariyanto.my.id-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://irvanariyanto.my.id)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-irvanariyanto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irvanariyanto/)
 [![GitHub](https://img.shields.io/badge/GitHub-irvanariyanto-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irvanariyanto)
 [![Focus](https://img.shields.io/badge/Focus-AI%20Automation-7C3AED?style=for-the-badge)](#)
