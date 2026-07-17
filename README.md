@@ -51,19 +51,6 @@ Workflow automation    ███████████████████
 Cloud reliability      ████████████████░░░░
 ```
 
-## 📈 GitHub overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=irvanariyanto&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irvanariyanto&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=irvanariyanto&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
 ## 🏆 Impact
 
 - Reduced manual review effort by **~95%** through automation
