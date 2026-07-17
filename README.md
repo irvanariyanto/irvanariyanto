@@ -4,7 +4,6 @@
 
 [![Website](https://img.shields.io/badge/Website-irvanariyanto.my.id-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://irvanariyanto.my.id)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-irvanariyanto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irvanariyanto/)
-[![GitHub](https://img.shields.io/badge/GitHub-irvanariyanto-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irvanariyanto)
 [![Focus](https://img.shields.io/badge/Focus-AI%20Automation-7C3AED?style=for-the-badge)](#)
 
 </div>
