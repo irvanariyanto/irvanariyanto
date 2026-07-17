@@ -53,9 +53,11 @@ Cloud reliability      ████████████████░░░
 
 ## 🏆 Impact
 
-- Reduced manual review effort by **~95%** through automation
-- Built production systems across backend, frontend, data, and DevOps layers
-- Designed AI-assisted workflows using retrieval and agent patterns
+- Reduced manual review effort by **~95%** through AI-assisted automation
+- Built production systems across backend, frontend, data, search, and DevOps layers
+- Delivered backend and full-stack services with Python, TypeScript, FastAPI, NestJS, React/Next.js, Docker, AWS, and Azure
+- Designed LLM workflows using RAG, LangGraph, MCP, A2A, and GPT-based integrations
+- Currently pursuing a Master’s degree in Information Technology at ITB
 
 ---
 
