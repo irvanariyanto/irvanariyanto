@@ -57,7 +57,7 @@ Cloud reliability      ████████████████░░░
 - Built production systems across backend, frontend, data, search, and DevOps layers
 - Delivered backend and full-stack services with Python, TypeScript, FastAPI, NestJS, React/Next.js, Docker, AWS, and Azure
 - Designed LLM workflows using RAG, LangGraph, MCP, A2A, and GPT-based integrations
-- Currently pursuing a Master’s degree in Information Technology at ITB
+- Completed a Master’s degree in Information Technology at ITB
 
 ---
 
